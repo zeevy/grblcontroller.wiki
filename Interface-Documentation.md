@@ -29,6 +29,17 @@
 
 
 ***
+## File Streaming Tab
+![](https://raw.githubusercontent.com/zeevy/grblcontroller/master/doc/wiki/FileSenderTab.png)
+
+* Area 1: This button is used to select a gcode file stored in phone memory or external memory. gcode file must end with any of the supported extensions.
+* Area 2: This will report the total lines in the gcode file and number lines sent while streaming. Line count will not include comment lines.
+* Area 3: Shows the time taken while streaming.
+* Area 4: Shows current overrides percents (feed and spindle) reported by grbl. It will also shows spindle speed if variable spindle is enabled.
+* Buttons **F1** and **F10** are used to change the feed overrides.
+* Buttons **S1** and **S10** are used to change the spindle overrides.
+* Buttons **R100**, **R50** and **R25** are used to change the rapid overrides.
+* Buttons **Spindle**, **Flood** and **Mist** are used to toggle their status.
 
 
 
