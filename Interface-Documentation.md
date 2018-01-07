@@ -17,6 +17,7 @@
 ***
 
 ## Jogging Control
+![](https://raw.githubusercontent.com/zeevy/grblcontroller/master/doc/wiki/JogginTab.png)
 
 * Buttons 1 to Button 10 are used to control the machine jog direction.
 * Button 11: Short click will do machine homing using **$H**. Login click will set all axes location in the active coordinate system to zero using **G10 L20 P0 X0Y0Z0**. Both methods will ask for a confirmation.
