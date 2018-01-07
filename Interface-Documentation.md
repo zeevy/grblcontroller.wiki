@@ -27,8 +27,8 @@
 * Button G54, G55, G56, and G57 are used to select or set the coordinate system. Short click will select the corresponding coordinate system while long click will save the current work position in the corresponding coordinate system.
 * Button 17 to Button 20 are custom button which needs to be enabled in settings. These buttons supports both short and long clicks and can be used to send custom commands.
 
-
 ***
+
 ## File Streaming Tab
 ![](https://raw.githubusercontent.com/zeevy/grblcontroller/master/doc/wiki/FileSenderTab.png)
 
@@ -41,5 +41,23 @@
 * Buttons **R100**, **R50** and **R25** are used to change the rapid overrides.
 * Buttons **Spindle**, **Flood** and **Mist** are used to toggle their status.
 
+***
+
+## Probing and TLO Section
+![](https://raw.githubusercontent.com/zeevy/grblcontroller/master/doc/wiki/ProbingTab.png)
+
+* Area 1: Used for setting the feed rate of probing.
+* Area 2: Used to set the probing plate thickness.
+* Area 3: Used to set the total distance to probe from the current position.
+* Area 4: It will display last successful probing position of Z-Axis.
+* Area 5: It Shows the current active TLO.
+* Switch 6: When on it will auto zero the Z-Axis based on the probing plate thickness after a successful probe. This will toggle to off position after a successful probe.
+* Button 7: **Probe** clicking on this will start the probe cycle using **G38.3**. Before probing it retrieves current distance mode (G90, G91) and units (G20, G21) and restores them after probing completed.
+* Button 8: **Probe + TLO** this used of tool change. 
+1. Probe with the first tool with out "Auto Adjust Z-Axis" enabled.
+2. Change the tool
+3. Press **Probe + TLO**, this should be done at the same place where you have done step 1.
+4. TLO is applied using **G43.1** as abs(lastProbe) - abs(currentProbe)
+* Button 9: **TLO Cancel** Click on this will cancel current tool length offset.
 
 
