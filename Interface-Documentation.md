@@ -3,14 +3,31 @@
 ## Machine Status Panel
 ![](https://raw.githubusercontent.com/zeevy/grblcontroller/master/doc/wiki/MachineStatusPanel.png)
 
-1. Grbl soft reset button. (asks for confirmation)
-2. Bluetooth device connect and disconnect button.
-3. Menu drop down
-4. Machine current status as reported by grbl ? query.
-5. X,Y and Z co-ordinates. These co-ordinates will change to color if corresponding limit switch is triggered.
-6. Machine position as reported by the grbl ? query.
-7. Work position as reported by the grbl ? query. Z axis co-ordinate will change to red color if TLO is active.
-8. Shows current active coordinate system, Units and Distance mode.
-9. Current feed rate as reported by grbl ? query.
-10. Buffer status on grbl. (need to enable via $10=2)
+Button 1: Grbl soft reset button. (asks for confirmation)
+Button 2: Bluetooth device connect and disconnect button.
+Button 3: Menu drop down
+Button 4: Machine current status as reported by grbl ? query.
+Button 5: X,Y and Z co-ordinates. These co-ordinates will change to color if corresponding limit switch is triggered.
+Button 6: Machine position as reported by the grbl ? query.
+Button 7: Work position as reported by the grbl ? query. Z axis co-ordinate will change to red color if TLO is active.
+Button 8: Shows current active coordinate system, Units and Distance mode.
+Button 9: Current feed rate as reported by grbl ? query.
+Button 10: Buffer status on grbl. (need to enable via $10=2)
+
+***
+
+## Jogging Control
+
+Buttons 1 to Button 10 are used to control the machine jog direction.
+Button 11: Short click will do machine homing using **$H**. Login click will set all axes location in the active coordinate system to zero using **G10 L20 P0 X0Y0Z0**. Both methods will ask for a confirmation.
+Button 12: Short click will send the jog stop command **0x85**. Long click will move the machine to zero position using G0 rapid move. Z-Axis will be moved up first, X and Y will be moved at the same time then Z is moved to zero position. Long click will ask for confirmation.
+Button 13: This button will turn to red color if alarm is active. Clicking on this will clear the alarm.
+Button 14 to Button 16: Short click will set selected axis position to zero using **G10 L20 P0 X0|Y0|Z0**. Long click will move the selected axis to its zero position using G0 rapid move. Both methods will ask for confirmation.
+Button G54, G55, G56, and G57 are used to select or set the coordinate system. Short click will select the corresponding coordinate system while long click will save the current work position in the corresponding coordinate system.
+Button 17 to Button 20 are custom button which needs to be enabled in settings. These buttons supports both short and long clicks and can be used to send custom commands.
+
+
+***
+
+
 
