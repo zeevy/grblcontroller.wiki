@@ -60,4 +60,14 @@
 4. TLO is applied using **G43.1** as abs(lastProbe) - abs(currentProbe)
 * Button 9: **TLO Cancel** Click on this will cancel current tool length offset.
 
+***
+
+## Console Section
+![](https://raw.githubusercontent.com/zeevy/grblcontroller/master/doc/wiki/ConsoleTab.png)
+
+* Area 1: This button is used to toggle the Grbl status messages in console.
+* Area 2: This will display the last 128 commands sent to Grbl.
+* Button 3: Short click will send the commands type in the text box to Grbl. Long click will clear the console messages.
+* Area 4: This is where you type in your custom commands to Grbl.
+
 
