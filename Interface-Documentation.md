@@ -67,7 +67,7 @@
 
 * Area 1: This button is used to toggle the Grbl status messages in console.
 * Area 2: This will display the last 128 commands sent to Grbl.
-* Button 3: Short click will send the commands type in the text box to Grbl. Long click will clear the console messages.
+* Button 3: Short click will send the commands typed in the text box to Grbl. Long click will clear the console messages.
 * Area 4: This is where you type in your custom commands to Grbl.
 
 
