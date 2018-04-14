@@ -17,7 +17,7 @@ After this LED on the HC-06 should be blinking.
 7. Make sure you have selected a baud rate of 9600 (if you are not changed the baud rate of HC-06 before) in your serial monitor. (line termination both \r and \n)
 8. Now type "AT" in the serial monitor with out " and press enter.
 
-You should see a response "Ok", if no "Ok" is printed then make sure you have followed the above steps correctly.
+You should see a response "Ok", if not then make sure you have followed the above steps correctly.
 
 9. type "AT+VERSION" in the serial monitor without " and press enter.
 
