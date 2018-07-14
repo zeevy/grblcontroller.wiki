@@ -20,7 +20,7 @@
 ![](https://raw.githubusercontent.com/zeevy/grblcontroller/master/doc/wiki/JogginTab.png)
 
 * Buttons 1 to Button 10 are used to control the machine jog direction.
-* Button 11: Short click will do machine homing using **$H**. Login click will set all axes location in the active coordinate system to zero using **G10 L20 P0 X0Y0Z0**. Both methods will ask for a confirmation.
+* Button 11: Short click will do machine homing using **$H**. Long click will set all axes location in the active coordinate system to zero using **G10 L20 P0 X0Y0Z0**. Both methods will ask for a confirmation.
 * Button 12: Short click will send the jog stop command **0x85**. Long click will move the machine to zero position using G0 rapid move. Z-Axis will be moved up first, X and Y will be moved at the same time then Z is moved to zero position. Long click will ask for confirmation.
 * Button 13: This button will turn to red color if alarm is active. Clicking on this will clear the alarm.
 * Button 14 to Button 16: Short click will set selected axis position to zero using **G10 L20 P0 X0|Y0|Z0**. Long click will move the selected axis to its zero position using G0 rapid move. Both methods will ask for confirmation.
